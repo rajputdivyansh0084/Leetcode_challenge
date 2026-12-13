@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/rajputdivyansh0084/Leetcode_challenge/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/rajputdivyansh0084/Leetcode_challenge/tree/master/0079-word-search) |
 | [1202-smallest-string-with-swaps](https://github.com/rajputdivyansh0084/Leetcode_challenge/tree/master/1202-smallest-string-with-swaps) |
+| [1844-replace-all-digits-with-characters](https://github.com/rajputdivyansh0084/Leetcode_challenge/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/rajputdivyansh0084/Leetcode_challenge/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/rajputdivyansh0084/Leetcode_challenge/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/rajputdivyansh0084/Leetcode_challenge/tree/master/2243-calculate-digit-sum-of-a-string) |
