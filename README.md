@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/rajputdivyansh0084/Leetcode_challenge/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/rajputdivyansh0084/Leetcode_challenge/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/rajputdivyansh0084/Leetcode_challenge/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/rajputdivyansh0084/Leetcode_challenge/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/rajputdivyansh0084/Leetcode_challenge/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/rajputdivyansh0084/Leetcode_challenge/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/rajputdivyansh0084/Leetcode_challenge/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0021-merge-two-sorted-lists](https://github.com/rajputdivyansh0084/Leetcode_challenge/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/rajputdivyansh0084/Leetcode_challenge/tree/master/0024-swap-nodes-in-pairs) |
 | [0061-rotate-list](https://github.com/rajputdivyansh0084/Leetcode_challenge/tree/master/0061-rotate-list) |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/rajputdivyansh0084/Leetcode_challenge/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 ## Stack
 |  |
 | ------- |
